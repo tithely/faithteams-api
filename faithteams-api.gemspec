@@ -38,7 +38,7 @@ Gem::Specification.new do |spec|
   spec.executables   = spec.files.grep(%r{^exe/}) { |f| File.basename(f) }
   spec.require_paths = ["lib"]
 
-  spec.add_dependency "activesupport", "~> 7.2"
+  spec.add_dependency "activesupport", "~> 7.2", ">= 7.2.3.2"
   spec.add_dependency "http", "~> 5.1"
 
   spec.add_development_dependency "byebug", "~> 11.1"
